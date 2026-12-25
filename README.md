@@ -11,6 +11,7 @@ shipping software since 1999. go & python mainly by choice.
 
 ### 🛠️ Things I've built
 - **[XOkepoint](https://xokepoint.com/)** - access control for AI agents calling **MCP** servers. Every tool call is checked against who the user is, which agent acts for them, and what the arguments say, using **OpenFGA** relations and rules on attributes. Agents get short tokens with delegation (RFC 8693) and per-instance limits (RFC 9396). Vendor credentials stay in the vault, never with the caller, and every call is recorded.
+- **[Marola]([https://github.com/fagnermourafeitosa/marola)** — A surfing game with no trick button: you shift the surfer's weight, physics does the rest, and the game names the move after you land it. Built in plain JavaScript and three.js, with no game engine or physics library..
 - **[Memory Stale](https://github.com/fagnermourafeitosa/memory-stale)** — persistent project memory for **Claude Code, Codex & Antigravity**, tied to the code that supports each claim. Tree-sitter fingerprints detect semantic changes and keep stale memories out of the agent's context. Local, deterministic, and stored as Markdown in Git.
 - **[Caderninho](https://github.com/fagnermourafeitosa/caderninho)** — a local-first notebook for macOS, designed in Portuguese. Notes, tasks, reminders & infinite canvases stay connected, with tasks linked to the passages they came from and related pages found entirely on your Mac using local model+embeddings.
 
