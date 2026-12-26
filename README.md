@@ -34,7 +34,7 @@ shipping software since 1999. go & python mainly by choice.
 2022. ├─ consultant · LLM agents, RAG, perf firefighting 
 2023  ├─ founder · affiliates whitelabel · LangGraph, Clickhouse, Go/Python/React on GCP
 2025  ├─ staff engineer · application & cloud security
-2026 ─┴─ founding team · Luure · HYperledge, SSI / ZKP, Go/Python, GCP  ← you are here
+2026 ─┴─ founding team · Luure · HYperledge, SSI / ZKP, Go/Python, whitelabel infra (K8s, Keda, NATS)  ← current
 ```
 
 Been an IC, a manager and a head of eng. Went back to the keyboard because that's where the fun is — but I still know how to connect engineering, data, product and business.
